@@ -1,0 +1,627 @@
+canonical_identifier: bkk:krp/KR3ep061/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ep061/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 沈菊人醫案
+  identifiers:
+    krp: KR3ep061
+  tags:
+    kr-categories: KR3ep
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep061.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep061_000-jc.yaml, hash: 'sha256:14dff6981c4a32d36293b61334693d145f22672787e241b6f9ae497f49c6589f'}
+  - {seq: 1, filename: KR3ep061_001-jc.yaml, hash: 'sha256:241b545bfc64127f054126f80215f78c86dfa70b9c373c5d94fd57df38963f02'}
+  - {seq: 3, filename: KR3ep061_003-jc.yaml, hash: 'sha256:f9e8ce37196dd827ebea47d707d57e97d85a1e268f4a4fa8f2b10274221fdf4f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep061_000-jc.markers.yaml, hash: 'sha256:27d441895341a9af14ee79131a1d32d482a430934febab347c3813d77fa998ba'}
+  - {seq: 1, role: markers, filename: assets/KR3ep061_001-jc.markers.yaml, hash: 'sha256:4f8e262593f5046c689b31eb2fa93a0249a3fd39911d1612a3c016446af36234'}
+  - {seq: 3, role: markers, filename: assets/KR3ep061_003-jc.markers.yaml, hash: 'sha256:be32827201f85dbbb015f3073240c7a1812332151a1c9ba576d3c0d31d318d12'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep061_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 512
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 22758
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 2599
+  label: 一溫邪
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d3
+    span:
+    - body
+    - 2599
+    - 4171
+  label: 二癍藍斑陰斑
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d4
+    span:
+    - body
+    - 4171
+    - 5135
+  label: 三疹㾦
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d5
+    span:
+    - body
+    - 5135
+    - 6659
+  label: 四暑濕
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d6
+    span:
+    - body
+    - 6659
+    - 7337
+  label: 五霍亂
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d7
+    span:
+    - body
+    - 7337
+    - 8611
+  label: 六寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d8
+    span:
+    - body
+    - 8611
+    - 10738
+  label: 七瘧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d9
+    span:
+    - body
+    - 10738
+    - 10863
+  label: 八癉瘧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d10
+    span:
+    - body
+    - 10863
+    - 12528
+  label: 九痢泄瀉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d11
+    span:
+    - body
+    - 12528
+    - 13582
+  label: 十中風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d12
+    span:
+    - body
+    - 13582
+    - 14401
+  label: 十一肝風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d13
+    span:
+    - body
+    - 14401
+    - 15307
+  label: 十二癇厥
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d14
+    span:
+    - body
+    - 15307
+    - 15881
+  label: 十三郁
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d15
+    span:
+    - body
+    - 15881
+    - 16059
+  label: 十四關格
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d16
+    span:
+    - body
+    - 16059
+    - 16445
+  label: 十五翻胃
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d17
+    span:
+    - body
+    - 16445
+    - 16515
+  label: 十六汗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d18
+    span:
+    - body
+    - 16515
+    - 16664
+  label: 十七血汗
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d19
+    span:
+    - body
+    - 16664
+    - 17012
+  label: 十八脫汗脫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d20
+    span:
+    - body
+    - 17012
+    - 17329
+  label: 十九衄血
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d21
+    span:
+    - body
+    - 17329
+    - 17545
+  label: 二十鼻淵
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d22
+    span:
+    - body
+    - 17545
+    - 17855
+  label: 二十一牙宣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d23
+    span:
+    - body
+    - 17855
+    - 17989
+  label: 二十二牙漏齒蠹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d24
+    span:
+    - body
+    - 17989
+    - 18199
+  label: 二十三頭痛耳脹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d25
+    span:
+    - body
+    - 18199
+    - 18549
+  label: 二十四胸痹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d26
+    span:
+    - body
+    - 18549
+    - 20241
+  label: 二十五脘痛瘕聚
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d27
+    span:
+    - body
+    - 20241
+    - 20360
+  label: 二十六消症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d28
+    span:
+    - body
+    - 20360
+    - 20610
+  label: 二十七疝氣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d29
+    span:
+    - body
+    - 20610
+    - 21064
+  label: 二十八腳氣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d30
+    span:
+    - body
+    - 21064
+    - 21610
+  label: 二十九風痹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d31
+    span:
+    - body
+    - 21610
+    - 21790
+  label: 三十鶴膝風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d32
+    span:
+    - body
+    - 21790
+    - 21957
+  label: 三十一腸痹
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d33
+    span:
+    - body
+    - 21957
+    - 22175
+  label: 三十二肛痔
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d34
+    span:
+    - body
+    - 22175
+    - 22539
+  label: 三十三流痰
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d35
+    span:
+    - body
+    - 22539
+    - 22632
+  label: 三十四痰癧
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep061_jc_001-d3d36
+    span:
+    - body
+    - 22632
+    - 22758
+  label: 三十五肝癰
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 20894
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 1142
+  label: 三十六咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d3
+    span:
+    - body
+    - 1142
+    - 2963
+  label: 三十七吐血
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d4
+    span:
+    - body
+    - 2963
+    - 5151
+  label: 三十八虛損
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d5
+    span:
+    - body
+    - 5151
+    - 5568
+  label: 三十九喉痹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d6
+    span:
+    - body
+    - 5568
+    - 5806
+  label: 四十失音
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d7
+    span:
+    - body
+    - 5806
+    - 6806
+  label: 四十一咽痛
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d8
+    span:
+    - body
+    - 6806
+    - 7112
+  label: 四十二哮喘
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d9
+    span:
+    - body
+    - 7112
+    - 9183
+  label: 四十三腫脹附臌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d10
+    span:
+    - body
+    - 9183
+    - 9400
+  label: 四十四黃癉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d11
+    span:
+    - body
+    - 9400
+    - 9983
+  label: 四十五便血
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d12
+    span:
+    - body
+    - 9983
+    - 10675
+  label: 四十六遺精
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d13
+    span:
+    - body
+    - 10675
+    - 10844
+  label: 四十七遺尿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d14
+    span:
+    - body
+    - 10844
+    - 11081
+  label: 四十八強中
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d15
+    span:
+    - body
+    - 11081
+    - 11772
+  label: 四十九淋濁
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d16
+    span:
+    - body
+    - 11772
+    - 12363
+  label: 五十血淋膏淋溺血
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d17
+    span:
+    - body
+    - 12363
+    - 12479
+  label: 五十一尿蟲
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d18
+    span:
+    - body
+    - 12479
+    - 13836
+  label: 五十二調經
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d19
+    span:
+    - body
+    - 13836
+    - 15206
+  label: 五十三淋帶
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d20
+    span:
+    - body
+    - 15206
+    - 16002
+  label: 五十四崩漏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d21
+    span:
+    - body
+    - 16002
+    - 16538
+  label: 五十五胎前
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d22
+    span:
+    - body
+    - 16538
+    - 20763
+  label: 五十六產後
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep061_jc_003-d4d23
+    span:
+    - body
+    - 20763
+    - 20894
+  label: 五十七交腸
+  type: section
+  level: 2
+hash: sha256:7c79e3960a2148192a38fc44f500d51dfdbaf1e555093edf755facc22a3866ff
