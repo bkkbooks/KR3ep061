@@ -124,12 +124,14 @@ markers:
   - {type: 'tls:seg', offset: 253, content: '', id: KR3ep061_jc_000-d2.p4s12}
   - {type: punctuation, offset: 258, content: 。, id: KR3ep061_jc_000-bkkpn63}
   - {type: 'tls:seg', offset: 258, content: '', id: KR3ep061_jc_000-d2.p4s13}
+  - {type: substitution, offset: 259, original: 莜, replacement: 蓧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20272}}
   - {type: punctuation, offset: 263, content: ，, id: KR3ep061_jc_000-bkkpn64}
   - {type: 'tls:seg', offset: 263, content: '', id: KR3ep061_jc_000-d2.p4s14}
   - {type: punctuation, offset: 268, content: ，, id: KR3ep061_jc_000-bkkpn65}
   - {type: 'tls:seg', offset: 268, content: '', id: KR3ep061_jc_000-d2.p4s15}
   - {type: punctuation, offset: 275, content: ，, id: KR3ep061_jc_000-bkkpn66}
   - {type: 'tls:seg', offset: 275, content: '', id: KR3ep061_jc_000-d2.p4s16}
+  - {type: substitution, offset: 276, original: 勖, replacement: 勗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18321}}
   - {type: punctuation, offset: 279, content: ：, id: KR3ep061_jc_000-bkkpn67}
   - {type: 'tls:seg', offset: 279, content: '', id: KR3ep061_jc_000-d2.p4s17}
   - {type: punctuation, offset: 279, content: 「, id: KR3ep061_jc_000-bkkpn68}
@@ -154,6 +156,7 @@ markers:
   - {type: 'tls:seg', offset: 330, content: '', id: KR3ep061_jc_000-d2.p4s26}
   - {type: punctuation, offset: 334, content: ，, id: KR3ep061_jc_000-bkkpn79}
   - {type: 'tls:seg', offset: 334, content: '', id: KR3ep061_jc_000-d2.p4s27}
+  - {type: substitution, offset: 341, original: 缽, replacement: 鉢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18210}}
   - {type: punctuation, offset: 342, content: 。, id: KR3ep061_jc_000-bkkpn80}
   - {type: 'tls:seg', offset: 342, content: '', id: KR3ep061_jc_000-d2.p4s28}
   - {type: punctuation, offset: 346, content: ，, id: KR3ep061_jc_000-bkkpn81}
@@ -194,6 +197,7 @@ markers:
   - {type: 'tls:seg', offset: 420, content: '', id: KR3ep061_jc_000-d2.p4s45}
   - {type: punctuation, offset: 420, content: 《, id: KR3ep061_jc_000-bkkpn100}
   - {type: punctuation, offset: 422, content: 》, id: KR3ep061_jc_000-bkkpn101}
+  - {type: substitution, offset: 427, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: punctuation, offset: 429, content: ！, id: KR3ep061_jc_000-bkkpn102}
   - {type: 'tls:seg', offset: 429, content: '', id: KR3ep061_jc_000-d2.p4s46}
   - {type: punctuation, offset: 434, content: ，, id: KR3ep061_jc_000-bkkpn103}
@@ -202,6 +206,7 @@ markers:
   - {type: 'tls:seg', offset: 441, content: '', id: KR3ep061_jc_000-d2.p4s48}
   - {type: punctuation, offset: 446, content: ，, id: KR3ep061_jc_000-bkkpn105}
   - {type: 'tls:seg', offset: 446, content: '', id: KR3ep061_jc_000-d2.p4s49}
+  - {type: substitution, offset: 448, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16587}}
   - {type: punctuation, offset: 453, content: 。, id: KR3ep061_jc_000-bkkpn106}
   - {type: 'tls:seg', offset: 453, content: '', id: KR3ep061_jc_000-d2.p4s50}
   - {type: punctuation, offset: 459, content: ，, id: KR3ep061_jc_000-bkkpn107}
@@ -226,4 +231,4 @@ markers:
   - {type: xml-element, offset: 512, content: '', id: KR3ep061_jc_000-d2p6_end, name: p, role: close, attrs: {'xml:id': KR3ep061_jc_000-d2p6}}
   body: []
   back: []
-hash: sha256:dd4ae9268409b732f3fc6eb5c7d0f61fcdda09189681e1675768a45e6a5647c4
+hash: sha256:4e6f9b2a0d5b96ff920d95a4ce07f1a32af659469fb292f6581aa8ef7dc8a9aa

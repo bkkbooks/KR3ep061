@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep061/v1
 canonical_location: https://kanripo.org/bkk/KR3ep061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 沈菊人醫案
   identifiers:
@@ -16,13 +16,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep061_000.yaml, hash: 'sha256:14dff6981c4a32d36293b61334693d145f22672787e241b6f9ae497f49c6589f'}
-  - {seq: 1, filename: KR3ep061_001.yaml, hash: 'sha256:241b545bfc64127f054126f80215f78c86dfa70b9c373c5d94fd57df38963f02'}
-  - {seq: 3, filename: KR3ep061_003.yaml, hash: 'sha256:f9e8ce37196dd827ebea47d707d57e97d85a1e268f4a4fa8f2b10274221fdf4f'}
+  - {seq: 0, filename: KR3ep061_000.yaml, hash: 'sha256:16170f733a255d3f4ff91082c42f3074783817b1ffdcc7a281967e4b1baa2341'}
+  - {seq: 1, filename: KR3ep061_001.yaml, hash: 'sha256:c841bfd3e55be7b01a71f143e4a58442e8501ad2d05da2cac53d9971101bbd9f'}
+  - {seq: 3, filename: KR3ep061_003.yaml, hash: 'sha256:8dee21bbe8bdb695d68ba4401bcf62071d16a607c65cb8bc023b18ce83acec83'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep061_000.markers.yaml, hash: 'sha256:dd4ae9268409b732f3fc6eb5c7d0f61fcdda09189681e1675768a45e6a5647c4'}
-  - {seq: 1, role: markers, filename: assets/KR3ep061_001.markers.yaml, hash: 'sha256:e40bbf13ece734f94aa7b4e9f3d3a69b0799d33cbbd6db01a12ca93ab82f2463'}
-  - {seq: 3, role: markers, filename: assets/KR3ep061_003.markers.yaml, hash: 'sha256:0d4d87c32064e48752f8e47ab8992e69a69a2ecc72eac7960be4825ebeed5783'}
+  - {seq: 0, role: markers, filename: assets/KR3ep061_000.markers.yaml, hash: 'sha256:4e6f9b2a0d5b96ff920d95a4ce07f1a32af659469fb292f6581aa8ef7dc8a9aa'}
+  - {seq: 1, role: markers, filename: assets/KR3ep061_001.markers.yaml, hash: 'sha256:4b49cae6208ce02020bc58f43db24a29378a432f6d5c183d38d251df2f3536e8'}
+  - {seq: 3, role: markers, filename: assets/KR3ep061_003.markers.yaml, hash: 'sha256:62f0f366d127996313aeae69e26fc6ab53e2148f42ed3b04e99c91fbe0fed6ed'}
 table_of_contents:
 - ref:
     seq: 0
@@ -624,4 +624,7 @@ table_of_contents:
   label: 五十七交腸
   type: section
   level: 2
-hash: sha256:f4411bc0fa6d8ac15a907490353307cf09c82f85f07f20c50cf7a3bd0dd99a9e
+hash: sha256:e7982649f804420811d4bbd04071f7ab8111b43ae545838494eddb974df28feb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
