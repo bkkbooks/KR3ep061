@@ -21,8 +21,8 @@ assets:
   - {seq: 3, filename: KR3ep061_003.yaml, hash: 'sha256:8dee21bbe8bdb695d68ba4401bcf62071d16a607c65cb8bc023b18ce83acec83'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ep061_000.markers.yaml, hash: 'sha256:4e6f9b2a0d5b96ff920d95a4ce07f1a32af659469fb292f6581aa8ef7dc8a9aa'}
-  - {seq: 1, role: markers, filename: assets/KR3ep061_001.markers.yaml, hash: 'sha256:4b49cae6208ce02020bc58f43db24a29378a432f6d5c183d38d251df2f3536e8'}
-  - {seq: 3, role: markers, filename: assets/KR3ep061_003.markers.yaml, hash: 'sha256:62f0f366d127996313aeae69e26fc6ab53e2148f42ed3b04e99c91fbe0fed6ed'}
+  - {seq: 1, role: markers, filename: assets/KR3ep061_001.markers.yaml, hash: 'sha256:9d2e74d6a1241b175fb523ecd4b80ae0c23d391b86af866fb7fede24e5ba52b4'}
+  - {seq: 3, role: markers, filename: assets/KR3ep061_003.markers.yaml, hash: 'sha256:099c55a43217b23367a1bb574f88d382f37e990dce17eaa94c49b63d17d66e9f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -624,7 +624,7 @@ table_of_contents:
   label: 五十七交腸
   type: section
   level: 2
-hash: sha256:e7982649f804420811d4bbd04071f7ab8111b43ae545838494eddb974df28feb
+hash: sha256:42d3679d7753f808cad6f89d82481be695df278aaabd499fd37e1923957c8d33
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
